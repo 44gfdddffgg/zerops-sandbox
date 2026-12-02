@@ -1,0 +1,10 @@
+zerops:
+  - setup: sandbox
+    build:
+      base: ubuntu@24.04
+      buildCommands:
+        - echo "Building sandbox..."
+      deployFiles: ./
+    run:
+      base: ubuntu@24.04
+      start: sleep infinity
