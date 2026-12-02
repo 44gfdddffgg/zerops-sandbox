@@ -3,7 +3,17 @@ zerops:
     build:
       base: ubuntu@24.04
       buildCommands:
-        - echo "Building sandbox..."
+        - echo 'Ready'
+      deployFiles: ./
+    run:
+      base: ubuntu@24.04
+      start: sleep infinity
+
+  - setup: more
+    build:
+      base: ubuntu@24.04
+      buildCommands:
+        - echo 'Ready'
       deployFiles: ./
     run:
       base: ubuntu@24.04
