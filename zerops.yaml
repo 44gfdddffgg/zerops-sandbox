@@ -18,3 +18,13 @@ zerops:
     run:
       base: ubuntu@24.04
       start: sleep infinity
+
+  - setup: more2
+    build:
+      base: ubuntu@24.04
+      buildCommands:
+        - echo 'Ready'
+      deployFiles: ./
+    run:
+      base: ubuntu@24.04
+      start: sleep infinity
